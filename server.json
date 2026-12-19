@@ -4,11 +4,22 @@
   "title": "Selfirm",
   "description": "Remote MCP server for solo-business bookkeeping and reconciled financial records—no bank logins.",
   "websiteUrl": "https://www.selfirm.com/developers/",
+  "icons": [
+    {
+      "src": "https://www.selfirm.com/favicon.svg",
+      "mimeType": "image/svg+xml"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/selfirm/selfirm-mcp/main/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["1024x1024"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/selfirm/selfirm-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
